@@ -1,0 +1,1240 @@
+------------------ show pnp time ------------------
+
+PnP Uptime: 4422892 ms, Device Uptime: 4424 sec, ClockSet:No
+PnP Started after system had restarted: 1108 ms
+	1. Setup Start PT: 0 ms, LastPT: 0 ms, Notified:0
+	2. Setup Abort PT: 0 ms, LastPT: 0 ms, Notified:0
+	3. Initial Banner PT: 5051 ms, LastPT: 5051 ms, Notified:2
+	4. Press RETURN PT: 5051 ms, LastPT: 5051 ms, Notified:2
+	5. Stdio Deallocate PT: 0 ms, LastPT: 0 ms, Notified:0
+	6. Write Memory Start PT: 4418600 ms, LastPT: 0 ms, Notified:1
+	7. Write Memory Done PT: 4418637 ms, LastPT: 4418637 ms, Notified:2
+	8. Write Erase PT: 0 ms, LastPT: 0 ms, Notified:0
+	9. PnP Subsystem Init PT: 0 ms, LastPT: 0 ms, Notified:1
+	10. PnP Discovery Start PT: 49 ms, LastPT: 0 ms, Notified:1
+	11. PnP Discovery Done PT: 0 ms, LastPT: 0 ms, Notified:0
+	12. PnP Save Startup Config Start PT: 0 ms, LastPT: 0 ms, Notified:0
+	13. PnP Save Startup Config Done PT: 0 ms, LastPT: 0 ms, Notified:0
+
+System possibly restarted at 19:43:31 UTC Thu Apr 9 2026
+Elapsed time between System-Restart and Press-RETURN: 6159 ms
+
+
+------------------ show pnp summary ------------------
+
+PnP Schema Version: 1.0, Baseline Tracking: rel22.1.20170217
+Device UDI: PID:Unix,VID:,SN:67109056
+UDI Checking: Yes
+SID: AuthOnly:No, MustValidate:No, MustRenew:No
+Security Enforced: No, PostReloadPriv'd Profile: N/A
+SUDI Certificate: N/A
+Device SUDI: N/A
+
+------------------ show pnp udi tracking ---------
+
+Best UDI:[-]
+Good UDI:[PID:Unix,VID:,SN:67109056]
+Incomplete UDI:[-]
+UDI by Master Registry:[]
+UDI by Entity MIBS:[]
+UDI by Platform Registry:[PID:Unix,VID:,SN:67109056]
+
+Platform PID:[Unix]
+MotherBoard PID:[-]
+Platform VID:[-]
+
+------------------ show pnp image information ---------
+
+Version=[15.2(CML_NIGHTLY_20180510)FLO_DSGS7]
+Image File=[unix:/opt/unetlab/addons/iol/bin/i86bi_LinuxL2-AdvEnterpriseK9-M_152_], Hash=[-], Size=0 bytes
+ReturnToRomReason=[reload]
+Boot Variable=[-], LdrVariable=[-]
+Config Variable=[-], Register=[0x0], RegNextBoot=[]
+
+------------------ show pnp hardware info ---------
+
+Host name:[Switch]
+Vendor:[Linux]
+Platform name:[Unix]
+Processor type:[Intel-x86]
+Hardware revision string:[-]
+Main memory size in bytes: 138323120
+I/O memory size in bytes: 0
+Board ID:[67109056]
+Board rework:[-]
+Processor revision:[-]
+Midplane revision:[-]
+Device Type:[-]
+Location:[-]
+
+------------------ show pnp file system info ---------
+
+FS Query: Count:2, Elapsed Time:0, Last Time:0, Worst Time:0 sec
+File System: Total:2, Last Total:2
+
+Filesystem unix:
+	Name:[unix], Type:[disk]
+	Local buffer Size in bytes: 2147479552, FreeSize in bytes: 2147479552
+	Read flag:1, Write flag: 1
+
+Filesystem nvram:
+	Name:[nvram], Type:[nvram]
+	Local buffer Size in bytes: 524288, FreeSize in bytes: 521274
+	Read flag:1, Write flag: 1
+
+------------------ show pnp stack information ---------
+
+Is stackable: No
+--------------- show pnp server tracking ---------------
+
+Server Issues: OK-to-ignore:Yes, Total Ignored:0
+Server Possible Retry Count:0, Critical Issues Count:0
+Last Issue Outstanding:No, Found on Profile:[-]
+
+-------------- show pnp config tracking ---------------
+
+Config Monitor: Off, Switched: 2
+Config Control Level:[Basic-Check], Last-ConfControl:[Basic-Check]
+Config Retry: 300, Interval: 1000 ms
+Config Reserved By:[-], Last-ConfReserve:[-]
+Startup Config: Found, Write Started: 2, Done: 2, PID: 3, Last-PID: 3
+Running Config: Not Locked, Safe Now: Yes, CLI Changed: 16, Bulk Count: 4, Last Delta: 16, PID: 3, Last-PID: 194
+Config Ext Service: Data: No, File: No
+
+-------------- show pnp ha tracking ---------------
+
+HA Presence Checking: No, RF Support Yes
+RF Op-Mode Registry: No, State: 0
+Config-Sync Registry: No, State: -
+Standby Notify Hot: 0, Cold: 0
+
+-------------- show pnp bootstrap tracking ---------------
+
+Bootstrap Handlers Count:10 
+Notifications: Inited:1, Started:11, Stopped:11, Terminated:0 
+LastTermination By:0.[PnP Discovery Manager], Reason:0.[-] 
+PrevLastTermination By:0.[PnP Discovery Manager], Reason:0.[-] 
+
+Interface Bringup: Total:160
+LastBringup By:0.[PnP Discovery Manager], InterfaceName:[Ethernet3/3]
+PrevLastBringup By:0.[PnP Discovery Manager], InterfaceName:[Ethernet3/2]
+
+Handler.0:[PnP Discovery Manager]: Inited:1, Started:11, Stopped:11, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:5.[Config Wizard], PrevLastReason:2.[Discovery Failed]
+  Interface Bringup: Issued:160, Noted:0, Ignored:0
+
+Handler.1:[Config Wizard]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.2:[Auto Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.3:[Smart Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.4:[USB Loader]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.5:[CNS Discovery Agent]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.6:[WebUI Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.7:[SMI Director]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.8:[AP Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.9:[AN Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+------------------ show pnp discovery -----------------
+
+
+Auto-Install: Started: 1, Done: 0, PID: 0, Last-PID: 0
+DHCP Auto-Install: Registry: Yes, Running: No, IP-Resolved: No
+Network Download: Enabled: No, Loaded: No
+Host Download: Enabled: No, Loaded: No
+PnP Auto-Wait: Complete: No, BT-Stopped: Yes, PID: 176, Last-PID: 176
+
+PnP Auto-Install IPv6 control:0, lastControl:0, TotalValidated:160
+	Auto Interface Bringup On:No, Last:No
+	Auto Unicast Routing On:No, Last:No, Enabled:No, Check:160, Ignored:160
+	Auto IPv6 Enable On:No, Last:No, Enabled:No, Check:160, Ignored:160
+	Auto Address DHCP On:No, Last:No, Enabled:No, Check:160, Ignored:160
+		DHCP Address Monitor Added:No, Notified:0, LastInterfaceNotified:[-]
+	Auto Address Auto Config Default On:No, Last:No, Enabled:No, Check:160, Ignored:160
+	Auto DHCP Request Vendor On:No, Last:No, Enabled:No, Check:160, Ignored:160
+	Auto DNS Set Domain On:No, Last:No
+
+Discovery IPv4 Goes First:Yes, IPv6 OKtoRun:Yes
+Time in ms: Method-Interval:1000, Loop-Interval:10000, Hello-Wait:10000, NAPP-Wait:60000 
+VRF Checked:No, Name:[-] 
+Active Discovery Methods:7 
+Method.1: PnP DHCP ipv4 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.2: PnP DHCP ipv6 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.3: PnP DNS ipv4 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.4: PnP DNS ipv6 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.5: PnP CCO ipv4 Discovery, Timeout:60 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.6: PnP CCO ipv6 Discovery, Timeout:60 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.7: PnP NAPP Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+PnP Discovery: PFD:[-], Run Count: 11, Status: Finished, Last Run: Unknown
+
+PnP DHCP IPv6 Discovery: InterfaceName:[-] Op17-Text:[-], Last-Op17-Text:[-]
+PnP DHCP IPv4 Discovery: InterfaceName:[-] Op43-Text:[-], Last-Op43-Text:[-]
+
+PnP DNS Discovery:
+	Domain Name Cache: Notified:0, Active:[-], Last:[-]
+	DNS Server Cache: Notified:0, Active:[-], OptLen=0
+	Last DNS Server Cache: [-], LastOptLen=0
+ - DNS Resolution Stats:
+	Interface Lookup: Total:320, Skipped:0, OK:0, Failed:0
+	Resolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Unresolved Count: Total:320, IPv4:160, IPv6:160, IPany:0
+	Domain Resolved:0, Unresolved:320
+	Hostname Resolved:0, Unresolved:0
+	Trustpool Resolved:0, Unresolved:0
+	NTP Server Resolved:0, Unresolved:0
+
+PnP CCO Discovery: Timer Running: No
+CCO Trustpool URL:[http://devicehelper.cisco.com/ca/trustpool]
+CCO PnP Server:[devicehelper.cisco.com], Resolved:No, IPv6:No
+CCO NTP Server:[time-pnp.cisco.com], Resolved:No, IPv6:No
+ - DNS Resolution Stats:
+	Interface Lookup: Total:0, Skipped:0, OK:0, Failed:0
+	Resolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Unresolved Count: Total:40, IPv4:20, IPv6:20, IPany:0
+	Domain Resolved:0, Unresolved:0
+	Hostname Resolved:0, Unresolved:20
+	Trustpool Resolved:0, Unresolved:0
+	NTP Server Resolved:0, Unresolved:20
+PnP NAPP Discovery: Running: No
+PnP NAPP PID: pxd: -1, pxc: -1, pxc_xmt: -1
+PnP WebUI Discovery: Enabled: No, Allowed: Yes
+PnP WebUI Config: IP: No, DHCP: No, DNS: No, HTTP: No
+
+
+------------------ show pnp ca bundles ------------------
+
+PnP NTP/SNTP Sync Total:0, Ignored:0, OK:0, Failed:0
+PnP Trustpool Backup Total:0, OK:0, Failed:0
+	Validated:0, Invalidated:0
+PnP Trustpool Install Total:0, OK:0, Failed:0
+PnP CA Bundle Validation Total:0, OK:0, Failed:0
+PnP CA Bundle Clenup Total:0, OK:0, Failed:0
+
+PnP CCO Trustpool: OKToBackup:Yes
+	Backup Total:0, OK:0, Failed:0
+	Validated=0, Invalidated:0, Tolerance=10
+	Current Backup Size:0 bytes, FilePath:[-], Source:[-]
+	Last Backup Size:0 bytes, FilePath:[-], Source:[-]
+
+PnP DNS Trustpool: OKToBackup:Yes
+	Backup Total:0, OK:0, Failed:0
+	Validated:0, Invalidated:0, Tolerance:10
+	Current Backup Size:0 bytes, FilePath:[-], Source:[-]
+	Last Backup Size:0 bytes, FilePath:[-], Source:[-]
+
+PnP DHCP Snooping: Supported: Yes, Validation: No, Registry: DHCP: Yes, Vlan: Yes, Trust Interfaces: Yes
+PnP DHCP-Op43: N/A, Ready: No, DHCP-Op60: ciscopnp, Ready: Yes
+
+PnP Proxy Name: none(Not Ready), Associated Profile: none(Not Found) 
+PnP Proxy Service Count: Change=0 Up=0 Down=0 NoOP=0 Fail=0 UDI=0 RSP=0
+
+
+------------------ show pnp profiles ------------------
+
+PnP Profiles: Active:0, Created:0, Deleted:0, Hidden:0
+
+Name            CBType Node     Primary-Path           Primary-Trans  Backup-Trans  
+
+
+------------------ show pnp counters ------------------
+
+
+------------------ show pnp tasks ---------------------
+
+Certificate-Install Task - Never Run
+
+Device-Auth Task - Never Run
+
+Device-Info Task - Never Run
+
+Image-Install Task - Never Run
+
+SMU Task - Never Run
+
+Config-Upgrade Task - Never Run
+
+CLI-Config Task - Never Run
+
+Licensing Task - Never Run
+
+File-Transfer Task - Never Run
+
+Redirection Task - Never Run
+
+CLI-Exec Task - Never Run
+
+Script Task - Never Run
+
+
+---------- show pnp file backup tracking -------------
+
+Last Backup Result:[-]
+Last Src File Path:[-], Size: 0, Checksum=[-]
+Last Src Backup Path:[-], Size: 0
+Last Src Backup Result:[-]
+Total Src Backup Count: 0
+Last Dest File Path:[-], Size: 0
+Last Dest Backup Path:[-]
+Last Dest Backup Result:[-]
+Total Dest Backup Count: 0
+Last Free FS0 Dir Name:[], Free Bytes: 0
+Last Free FS1 Dir Name:[], Free Bytes: 0
+
+------------------ show pnp services ------------------
+
+Service name: PnP Bootstrap Service, Run Count: 11 (S=0/F=11/O=0), Status: Last Run Failed, Elapsed Time: 310004 ms
+Service name: PnP Auto-Install Service, Status: Never Run
+Service name: PnP Discovery Service, Run Count: 11 (S=0/F=11/O=0), Status: Last Run Failed, Elapsed Time: 310004 ms
+Service name: PnP DHCP Discovery Service, Run Count: 20 (S=0/F=20/O=0), Status: Last Run Failed, Elapsed Time: <1 ms
+Service name: PnP DNS Discovery Service, Run Count: 20 (S=0/F=20/O=0), Status: Last Run Failed, Elapsed Time: <1 ms
+Service name: PnP Platform Discovery Service, Status: Never Run
+Service name: PnP CCO Discovery Service, Run Count: 20 (S=0/F=20/O=0), Status: Last Run Failed, Elapsed Time: <1 ms
+Service name: PnP Webui Discovery Service, Status: Never Run
+Service name: PnP NAPP Discovery Service, Run Count: 10 (S=0/F=10/O=0), Status: Last Run Failed, Elapsed Time: 60005 ms
+Service name: PnP SMI Discovery Service, Status: Never Run
+Service name: PnP Capability Service, Status: Never Run
+Service name: PnP Certificate-Install Service, Status: Never Run
+Service name: PnP Config-Change Service, Run Count: 6 (S=3/F=3/O=0), Status: Last Run Success, Elapsed Time: <1 ms
+Service name: PnP Config-Upgrade Service, Status: Never Run
+Service name: PnP CLI-Config Service, Status: Never Run
+Service name: PnP Device-Info Service, Status: Never Run
+Service name: PnP CLI-Exec Service, Status: Never Run
+Service name: PnP File-Transfer Service, Status: Never Run
+Service name: PnP Image-Install Service, Status: Never Run
+Service name: PnP Licensing Service, Status: Never Run
+Service name: PnP Location Service, Status: Never Run
+Service name: PnP Napp Service, Status: Never Run
+Service name: PnP NappServer Service, Status: Never Run
+Service name: PnP Notify Service, Status: Never Run
+Service name: PnP Proxy Service, Status: Never Run
+Service name: PnP Server redirection Service, Status: Never Run
+Service name: PnP Script Service, Status: Never Run
+Service name: PnP Snmp Service, Status: Never Run
+Service name: PnP Snooping Service, Status: Never Run
+Service name: PnP Syslog Service, Status: Never Run
+Service name: PnP Topology Service, Status: Never Run
+Service name: PnP Device-Auth Service, Status: Never Run
+Service name: PnP Work-Req Service, Status: Never Run
+Service name: PnP Work-Backoff Service, Status: Never Run
+Service name: PnP Response Service, Status: Never Run
+Service name: PnP Fault Service, Status: Never Run
+Service name: PnP Work-Info Service, Status: Never Run
+
+
+---------------- show pnp cert service info ---------------
+
+PnP Cert Service Total:0, OK:0, Fail:0
+Last-Svc-OK:No, Last-Failure:[-]
+
+PnP Trustpool Install: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpool Uninstall: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpoint Install: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpoint Uninstall: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+
+--------------- show pnp errors tracking ---------------
+
+Service Errors: Total:0
+  Last Service Error: Type:0, Msg:[]
+  Prev-Last Service Error: Type:0, Msg:[]
+
+Config XML Errors: Total:0
+  Last Config Error: Reason:0, Msg:[], RCA:0, Msg:[]
+Exec XML Errors: Total:0
+  Last Exec Error: Reason:0, Msg:[], RCA:0, Msg:[]
+
+
+--------------- show pnp reconfig ---------------
+
+Reconfiguration Malloc:0, Free:0, Reconfig'd:0
+
+-------------- show pnp performance stats -------------
+
+XMLMI and XMLPI Performance Statistics
+
+  PStat: Parser CLI(action_func), type 111, count 79 (ok 79, fault 0, others 0)
+	  ok elapsed (ms) total 116, avg 1, best 1, worst 38, last 1
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Bootstrap Service, type 7601, count 11 (ok 0, fault 11, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 4320787, avg 392798, best 310004, worst 402109, last 310004
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Auto-Install Service, type 7602, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Discovery Service, type 7001, count 11 (ok 0, fault 11, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 4320788, avg 392798, best 310004, worst 402109, last 310004
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP DHCP Discovery Service, type 7002, count 20 (ok 0, fault 20, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 20, avg 1, best 1, worst 1, last 1
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP DNS Discovery Service, type 7003, count 20 (ok 0, fault 20, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 20, avg 1, best 1, worst 1, last 1
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Platform Discovery Service, type 7004, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CCO Discovery Service, type 7005, count 20 (ok 0, fault 20, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 180218, avg 9010, best 1, worst 18028, last 1
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Webui Discovery Service, type 7006, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP NAPP Discovery Service, type 7007, count 10 (ok 0, fault 10, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 600045, avg 60004, best 60000, worst 60008, last 60005
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP SMI Discovery Service, type 7008, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Capability Service, type 5101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Certificate-Install Service, type 7201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CLI-Config Service, type 5201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Config-Change Service, type 5203, count 6 (ok 3, fault 3, others 0)
+	  ok elapsed (ms) total 50, avg 16, best 1, worst 37, last 1
+	  fault elapsed (ms) total 14460, avg 4820, best 1490, worst 11479, last 11479
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Config-Upgrade Service, type 5202, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Device-Info Service, type 5301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CLI-Exec Service, type 5401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Execute Service, type 5404, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Exec-Shell Parser, type 5402, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Exec-CLI Parser, type 5403, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Fault Service, type 7301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP FileSys Service, type 5501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP File-Transfer Service, type 5502, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Image-Install Service, type 5601, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Licensing Service, type 5701, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Location Service, type 5801, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Management Service, type 5901, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Napp Service, type 6001, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP NappServer Service, type 6002, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Notify Service, type 6101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Proxy Service, type 6201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Server redirection Service, type 7101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Reload Service, type 6301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Response Service, type 7401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Script Service, type 6401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Snmp Service, type 6501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Snooping Service, type 6601, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Syslog Service, type 6701, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Topology Service, type 6801, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Device-Auth Service, type 7501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Backoff Service, type 6901, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Req Service, type 6902, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Info Service, type 6903, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Config, type 901, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Event, type 902, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Exec, type 903, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Initial, type 904, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Inventory, type 905, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: CSVC Retrieve, type 906, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+
+------------------ show pnp trace ------------------
+
+[04/09/26 20:29:51.018 UTC 392 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:29:51.018 UTC 393 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 394 258] 106 _paivac.info: validating all ipv6 controls for Ethernet2/1
+[04/09/26 20:29:51.018 UTC 395 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:29:51.018 UTC 396 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 397 258] 107 _paivac.info: validating all ipv6 controls for Ethernet2/2
+[04/09/26 20:29:51.018 UTC 398 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:29:51.018 UTC 399 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 39A 258] 108 _paivac.info: validating all ipv6 controls for Ethernet2/3
+[04/09/26 20:29:51.018 UTC 39B 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:29:51.018 UTC 39C 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 39D 258] 109 _paivac.info: validating all ipv6 controls for Ethernet3/0
+[04/09/26 20:29:51.018 UTC 39E 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:29:51.018 UTC 39F 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 3A0 258] 110 _paivac.info: validating all ipv6 controls for Ethernet3/1
+[04/09/26 20:29:51.018 UTC 3A1 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:29:51.018 UTC 3A2 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 3A3 258] 111 _paivac.info: validating all ipv6 controls for Ethernet3/2
+[04/09/26 20:29:51.018 UTC 3A4 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:29:51.018 UTC 3A5 258] CLEAN UP VRF
+[04/09/26 20:29:51.018 UTC 3A6 258] 112 _paivac.info: validating all ipv6 controls for Ethernet3/3
+[04/09/26 20:29:51.018 UTC 3A7 258] 14 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:29:51.018 UTC 3A8 258] 14 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:29:51.018 UTC 3A9 258] 7 _pd6d.wAr.fin: PnP DNS ipv6 discovery not successful
+[04/09/26 20:29:53.020 UTC 3AA 258] 7 _pc4d.info: Starting PnP CCO ipv4 discovery
+[04/09/26 20:29:53.020 UTC 3AB 258] 13 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:29:53.020 UTC 3AC 258] 13 _picw.don: NO CCO wait process exists.
+[04/09/26 20:29:53.020 UTC 3AD 258] 13 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:30:11.045 UTC 3AE 258] 13 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:30:11.045 UTC 3AF 258] 7 _pc4d.don: PnP CCO ipv4 discovery not successful
+[04/09/26 20:30:13.049 UTC 3B0 258] 7 _pc6d.info: Starting PnP CCO ipv6 discovery
+[04/09/26 20:30:13.049 UTC 3B1 258] 14 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:30:13.049 UTC 3B2 258] 14 _picw.don: NO CCO wait process exists.
+[04/09/26 20:30:13.049 UTC 3B3 258] 14 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:30:13.049 UTC 3B4 258] 14 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:30:13.049 UTC 3B5 258] 7 _pc6d.don: PnP CCO ipv6 discovery not successful
+[04/09/26 20:30:15.055 UTC 3B6 258] 7 _pnd.snd: starting NAPP discovery
+[04/09/26 20:30:15.055 UTC 3B7 258] 7 _sisfn.sis: Setting interface state for NAPP
+[04/09/26 20:30:15.055 UTC 3B8 258] 7 _ppxl.xpc: pnp_pxc_xmt_process created. listener_pid=74
+[04/09/26 20:30:15.055 UTC 3B9 3] 7 _ppnw.don: New packet workspace 0xED0C9E60
+[04/09/26 20:30:15.055 UTC 3BA 3] 7 _ppcrs.don: done
+[04/09/26 20:30:15.055 UTC 3BB 74] 7 _ppxl.esl: Entering sending loop.
+[04/09/26 20:30:15.055 UTC 3BC 74] 7 _ppxl.spl: str_port_len=5, client_port_no=58682, str_client_ip_len=7 pxy_client_ip = 0.0.0.0
+[04/09/26 20:30:15.055 UTC 3BD 74] 7 _ppxl.hlo: String hello = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:58682OP157:0.0.0.0
+[04/09/26 20:30:15.055 UTC 3BE 74] 7 _ppxl.rst: sendto returns 75
+[04/09/26 20:30:15.055 UTC 3BF 74] 7 _ppxl.sdt: PROXY CLIENT: sent data = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:58682OP157:0.0.0.0
+[04/09/26 20:31:15.060 UTC 3C0 74] 7 _pprc.wAr.dlr: setting FAIL discovery
+[04/09/26 20:31:15.060 UTC 3C1 74] 7 _ppxl.don - Killing proxy client sending and receiving processes
+[04/09/26 20:31:15.060 UTC 3C2 74] 7 _str.info.: Timeout status response sent for client id=[PID:Unix,VID:,SN:67109056], data=[OPRESPSTATUS:OP1125:PID:Unix,VID:,SN:67109056OP123:1.0OP13OPTRANSS19:TRANSACTION TIMEOUTOPSTATUS33:PROXY CLIENT RETRY COUNT EXCEEDEDOPERRMSG75:Proxy client retry count exceeded. Proxy client process is no longer active]
+[04/09/26 20:31:15.060 UTC 3C3 74] 7 _cpptrs.sop: Socket open succeeded
+[04/09/26 20:31:15.060 UTC 3C4 74] 7 _dpptrs.don: Closing socket
+[04/09/26 20:31:15.060 UTC 3C5 74] 7 _ppxl.sle: Sending loop exited.
+[04/09/26 20:31:15.060 UTC 3C6 74] 7 _ppxc.soc: Closing socket
+[04/09/26 20:31:15.060 UTC 3C7 74] 7 _ppxc.don: Killing process
+[04/09/26 20:31:15.060 UTC 3C8 258] 7 _pwon.bev: Received NAPP complete status
+[04/09/26 20:31:17.070 UTC 3C9 258] Info: PnP profile configuration was unsuccessful
+[04/09/26 20:31:17.070 UTC 3CA 258] 7 _pdcr.def: PnP discovery failed on 9
+[04/09/26 20:31:27.071 UTC 3CB 258] Info: Startup config does not exists
+[04/09/26 20:31:27.071 UTC 3CC 258] Platform discovery not required
+[04/09/26 20:31:27.071 UTC 3CD 258] 1 spd.drc: PnP Discovery trial number[8]
+[04/09/26 20:31:27.071 UTC 3CE 258] 1 spd.rai: Restarting autoinstall
+[04/09/26 20:31:37.079 UTC 3CF 258] 1 spd.idm: Initiating PnP discovery manager
+[04/09/26 20:31:37.079 UTC 3D0 258] Info: PNP discovery reqd - DHCP Reqd:1
+
+[04/09/26 20:31:37.079 UTC 3D1 258] 8 _pawpc.info: waiting for autoinstall
+[04/09/26 20:31:37.079 UTC 3D2 258] 8 _pawpc.info: Autoinstall wait process is already running
+[04/09/26 20:36:37.083 UTC 3D3 258] 8 _pawpc.info: PnP autoinstall exceeded timeout (300) seconds
+[04/09/26 20:36:37.083 UTC 3D4 258] 8 _paptc.don: autoinstall timer cleaned up
+[04/09/26 20:36:37.083 UTC 3D5 258] 8 _pddio.err.pro: no op43 discovered
+[04/09/26 20:36:37.083 UTC 3D6 258] cant discover via dhcp ipv4 op43
+[04/09/26 20:36:37.083 UTC 3D7 258] 8 _pdh4d.wAr.fin: PnP DHCP ipv4 discovery not successful
+[04/09/26 20:36:39.096 UTC 3D8 258] 8 _pddio.pro: no op17 discovered
+[04/09/26 20:36:39.096 UTC 3D9 258] cant discover via dhcp ipv6 op17
+[04/09/26 20:36:39.096 UTC 3DA 258] 8 _pdh6d.wAr.fin: PnP DHCP ipv6 discovery not successful
+[04/09/26 20:36:41.105 UTC 3DB 258] 8 _pd4d.info: Starting PnP DNS ipv4 discovery
+[04/09/26 20:36:41.105 UTC 3DC 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3DD 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:36:41.105 UTC 3DE 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3DF 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:36:41.105 UTC 3E0 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3E1 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:36:41.105 UTC 3E2 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3E3 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:36:41.105 UTC 3E4 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3E5 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:36:41.105 UTC 3E6 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3E7 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:36:41.105 UTC 3E8 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3E9 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:36:41.105 UTC 3EA 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3EB 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:36:41.105 UTC 3EC 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3ED 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:36:41.105 UTC 3EE 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3EF 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:36:41.105 UTC 3F0 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3F1 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:36:41.105 UTC 3F2 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3F3 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:36:41.105 UTC 3F4 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3F5 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:36:41.105 UTC 3F6 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3F7 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:36:41.105 UTC 3F8 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3F9 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:36:41.105 UTC 3FA 258] CLEAN UP VRF
+[04/09/26 20:36:41.105 UTC 3FB 258] 15 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:36:41.105 UTC 3FC 258] 15 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:36:41.105 UTC 3FD 258] 8 _pd4d.wAr.fin: PnP DNS ipv4 discovery not successful
+[04/09/26 20:36:43.113 UTC 3FE 258] 8 _pd6d.info: Starting PnP DNS ipv6 discovery
+[04/09/26 20:36:43.113 UTC 3FF 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 400 258] 113 _paivac.info: validating all ipv6 controls for Ethernet0/0
+[04/09/26 20:36:43.113 UTC 401 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:36:43.113 UTC 402 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 403 258] 114 _paivac.info: validating all ipv6 controls for Ethernet0/1
+[04/09/26 20:36:43.113 UTC 404 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:36:43.113 UTC 405 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 406 258] 115 _paivac.info: validating all ipv6 controls for Ethernet0/2
+[04/09/26 20:36:43.113 UTC 407 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:36:43.113 UTC 408 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 409 258] 116 _paivac.info: validating all ipv6 controls for Ethernet0/3
+[04/09/26 20:36:43.113 UTC 40A 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:36:43.113 UTC 40B 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 40C 258] 117 _paivac.info: validating all ipv6 controls for Ethernet1/0
+[04/09/26 20:36:43.113 UTC 40D 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:36:43.113 UTC 40E 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 40F 258] 118 _paivac.info: validating all ipv6 controls for Ethernet1/1
+[04/09/26 20:36:43.113 UTC 410 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:36:43.113 UTC 411 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 412 258] 119 _paivac.info: validating all ipv6 controls for Ethernet1/2
+[04/09/26 20:36:43.113 UTC 413 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:36:43.113 UTC 414 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 415 258] 120 _paivac.info: validating all ipv6 controls for Ethernet1/3
+[04/09/26 20:36:43.113 UTC 416 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:36:43.113 UTC 417 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 418 258] 121 _paivac.info: validating all ipv6 controls for Ethernet2/0
+[04/09/26 20:36:43.113 UTC 419 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:36:43.113 UTC 41A 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 41B 258] 122 _paivac.info: validating all ipv6 controls for Ethernet2/1
+[04/09/26 20:36:43.113 UTC 41C 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:36:43.113 UTC 41D 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 41E 258] 123 _paivac.info: validating all ipv6 controls for Ethernet2/2
+[04/09/26 20:36:43.113 UTC 41F 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:36:43.113 UTC 420 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 421 258] 124 _paivac.info: validating all ipv6 controls for Ethernet2/3
+[04/09/26 20:36:43.113 UTC 422 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:36:43.113 UTC 423 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 424 258] 125 _paivac.info: validating all ipv6 controls for Ethernet3/0
+[04/09/26 20:36:43.113 UTC 425 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:36:43.113 UTC 426 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 427 258] 126 _paivac.info: validating all ipv6 controls for Ethernet3/1
+[04/09/26 20:36:43.113 UTC 428 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:36:43.113 UTC 429 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 42A 258] 127 _paivac.info: validating all ipv6 controls for Ethernet3/2
+[04/09/26 20:36:43.113 UTC 42B 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:36:43.113 UTC 42C 258] CLEAN UP VRF
+[04/09/26 20:36:43.113 UTC 42D 258] 128 _paivac.info: validating all ipv6 controls for Ethernet3/3
+[04/09/26 20:36:43.113 UTC 42E 258] 16 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:36:43.113 UTC 42F 258] 16 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:36:43.113 UTC 430 258] 8 _pd6d.wAr.fin: PnP DNS ipv6 discovery not successful
+[04/09/26 20:36:45.119 UTC 431 258] 8 _pc4d.info: Starting PnP CCO ipv4 discovery
+[04/09/26 20:36:45.119 UTC 432 258] 15 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:36:45.119 UTC 433 258] 15 _picw.don: NO CCO wait process exists.
+[04/09/26 20:36:45.119 UTC 434 258] 15 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:37:03.144 UTC 435 258] 15 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:37:03.144 UTC 436 258] 8 _pc4d.don: PnP CCO ipv4 discovery not successful
+[04/09/26 20:37:05.149 UTC 437 258] 8 _pc6d.info: Starting PnP CCO ipv6 discovery
+[04/09/26 20:37:05.149 UTC 438 258] 16 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:37:05.149 UTC 439 258] 16 _picw.don: NO CCO wait process exists.
+[04/09/26 20:37:05.149 UTC 43A 258] 16 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:37:05.149 UTC 43B 258] 16 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:37:05.149 UTC 43C 258] 8 _pc6d.don: PnP CCO ipv6 discovery not successful
+[04/09/26 20:37:07.161 UTC 43D 258] 8 _pnd.snd: starting NAPP discovery
+[04/09/26 20:37:07.161 UTC 43E 258] 8 _sisfn.sis: Setting interface state for NAPP
+[04/09/26 20:37:07.162 UTC 43F 258] 8 _ppxl.xpc: pnp_pxc_xmt_process created. listener_pid=74
+[04/09/26 20:37:07.162 UTC 440 3] 8 _ppnw.don: New packet workspace 0xED0C9E60
+[04/09/26 20:37:07.162 UTC 441 3] 8 _ppcrs.don: done
+[04/09/26 20:37:07.162 UTC 442 74] 8 _ppxl.esl: Entering sending loop.
+[04/09/26 20:37:07.162 UTC 443 74] 8 _ppxl.spl: str_port_len=5, client_port_no=52654, str_client_ip_len=7 pxy_client_ip = 0.0.0.0
+[04/09/26 20:37:07.162 UTC 444 74] 8 _ppxl.hlo: String hello = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:52654OP157:0.0.0.0
+[04/09/26 20:37:07.162 UTC 445 74] 8 _ppxl.rst: sendto returns 75
+[04/09/26 20:37:07.162 UTC 446 74] 8 _ppxl.sdt: PROXY CLIENT: sent data = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:52654OP157:0.0.0.0
+[04/09/26 20:38:07.166 UTC 447 74] 8 _pprc.wAr.dlr: setting FAIL discovery
+[04/09/26 20:38:07.166 UTC 448 74] 8 _ppxl.don - Killing proxy client sending and receiving processes
+[04/09/26 20:38:07.166 UTC 449 74] 8 _str.info.: Timeout status response sent for client id=[PID:Unix,VID:,SN:67109056], data=[OPRESPSTATUS:OP1125:PID:Unix,VID:,SN:67109056OP123:1.0OP13OPTRANSS19:TRANSACTION TIMEOUTOPSTATUS33:PROXY CLIENT RETRY COUNT EXCEEDEDOPERRMSG75:Proxy client retry count exceeded. Proxy client process is no longer active]
+[04/09/26 20:38:07.166 UTC 44A 74] 8 _cpptrs.sop: Socket open succeeded
+[04/09/26 20:38:07.167 UTC 44B 74] 8 _dpptrs.don: Closing socket
+[04/09/26 20:38:07.167 UTC 44C 74] 8 _ppxl.sle: Sending loop exited.
+[04/09/26 20:38:07.167 UTC 44D 74] 8 _ppxc.soc: Closing socket
+[04/09/26 20:38:07.167 UTC 44E 74] 8 _ppxc.don: Killing process
+[04/09/26 20:38:07.167 UTC 44F 258] 8 _pwon.bev: Received NAPP complete status
+[04/09/26 20:38:09.179 UTC 450 258] Info: PnP profile configuration was unsuccessful
+[04/09/26 20:38:09.179 UTC 451 258] 8 _pdcr.def: PnP discovery failed on 9
+[04/09/26 20:38:19.184 UTC 452 258] Info: Startup config does not exists
+[04/09/26 20:38:19.184 UTC 453 258] Platform discovery not required
+[04/09/26 20:38:19.184 UTC 454 258] 1 spd.drc: PnP Discovery trial number[9]
+[04/09/26 20:38:19.184 UTC 455 258] 1 spd.rai: Restarting autoinstall
+[04/09/26 20:38:29.188 UTC 456 258] 1 spd.idm: Initiating PnP discovery manager
+[04/09/26 20:38:29.188 UTC 457 258] Info: PNP discovery reqd - DHCP Reqd:1
+
+[04/09/26 20:38:29.188 UTC 458 258] 9 _pawpc.info: waiting for autoinstall
+[04/09/26 20:38:29.188 UTC 459 258] 9 _pawpc.info: Autoinstall wait process is already running
+[04/09/26 20:43:29.188 UTC 45A 258] 9 _pawpc.info: PnP autoinstall exceeded timeout (300) seconds
+[04/09/26 20:43:29.188 UTC 45B 258] 9 _paptc.don: autoinstall timer cleaned up
+[04/09/26 20:43:29.188 UTC 45C 258] 9 _pddio.err.pro: no op43 discovered
+[04/09/26 20:43:29.188 UTC 45D 258] cant discover via dhcp ipv4 op43
+[04/09/26 20:43:29.188 UTC 45E 258] 9 _pdh4d.wAr.fin: PnP DHCP ipv4 discovery not successful
+[04/09/26 20:43:31.192 UTC 45F 258] 9 _pddio.pro: no op17 discovered
+[04/09/26 20:43:31.192 UTC 460 258] cant discover via dhcp ipv6 op17
+[04/09/26 20:43:31.192 UTC 461 258] 9 _pdh6d.wAr.fin: PnP DHCP ipv6 discovery not successful
+[04/09/26 20:43:33.199 UTC 462 258] 9 _pd4d.info: Starting PnP DNS ipv4 discovery
+[04/09/26 20:43:33.199 UTC 463 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 464 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:43:33.199 UTC 465 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 466 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:43:33.199 UTC 467 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 468 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:43:33.199 UTC 469 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 46A 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:43:33.199 UTC 46B 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 46C 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:43:33.199 UTC 46D 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 46E 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:43:33.199 UTC 46F 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 470 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:43:33.199 UTC 471 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 472 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:43:33.199 UTC 473 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 474 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:43:33.199 UTC 475 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 476 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:43:33.199 UTC 477 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 478 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:43:33.199 UTC 479 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 47A 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:43:33.199 UTC 47B 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 47C 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:43:33.199 UTC 47D 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 47E 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:43:33.199 UTC 47F 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 480 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:43:33.199 UTC 481 258] CLEAN UP VRF
+[04/09/26 20:43:33.199 UTC 482 258] 17 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:43:33.199 UTC 483 258] 17 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:43:33.199 UTC 484 258] 9 _pd4d.wAr.fin: PnP DNS ipv4 discovery not successful
+[04/09/26 20:43:35.210 UTC 485 258] 9 _pd6d.info: Starting PnP DNS ipv6 discovery
+[04/09/26 20:43:35.210 UTC 486 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 487 258] 129 _paivac.info: validating all ipv6 controls for Ethernet0/0
+[04/09/26 20:43:35.210 UTC 488 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:43:35.210 UTC 489 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 48A 258] 130 _paivac.info: validating all ipv6 controls for Ethernet0/1
+[04/09/26 20:43:35.210 UTC 48B 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:43:35.210 UTC 48C 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 48D 258] 131 _paivac.info: validating all ipv6 controls for Ethernet0/2
+[04/09/26 20:43:35.210 UTC 48E 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:43:35.210 UTC 48F 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 490 258] 132 _paivac.info: validating all ipv6 controls for Ethernet0/3
+[04/09/26 20:43:35.210 UTC 491 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:43:35.210 UTC 492 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 493 258] 133 _paivac.info: validating all ipv6 controls for Ethernet1/0
+[04/09/26 20:43:35.210 UTC 494 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:43:35.210 UTC 495 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 496 258] 134 _paivac.info: validating all ipv6 controls for Ethernet1/1
+[04/09/26 20:43:35.210 UTC 497 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:43:35.210 UTC 498 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 499 258] 135 _paivac.info: validating all ipv6 controls for Ethernet1/2
+[04/09/26 20:43:35.210 UTC 49A 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:43:35.210 UTC 49B 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 49C 258] 136 _paivac.info: validating all ipv6 controls for Ethernet1/3
+[04/09/26 20:43:35.210 UTC 49D 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:43:35.210 UTC 49E 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 49F 258] 137 _paivac.info: validating all ipv6 controls for Ethernet2/0
+[04/09/26 20:43:35.210 UTC 4A0 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:43:35.210 UTC 4A1 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4A2 258] 138 _paivac.info: validating all ipv6 controls for Ethernet2/1
+[04/09/26 20:43:35.210 UTC 4A3 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:43:35.210 UTC 4A4 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4A5 258] 139 _paivac.info: validating all ipv6 controls for Ethernet2/2
+[04/09/26 20:43:35.210 UTC 4A6 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:43:35.210 UTC 4A7 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4A8 258] 140 _paivac.info: validating all ipv6 controls for Ethernet2/3
+[04/09/26 20:43:35.210 UTC 4A9 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:43:35.210 UTC 4AA 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4AB 258] 141 _paivac.info: validating all ipv6 controls for Ethernet3/0
+[04/09/26 20:43:35.210 UTC 4AC 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:43:35.210 UTC 4AD 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4AE 258] 142 _paivac.info: validating all ipv6 controls for Ethernet3/1
+[04/09/26 20:43:35.210 UTC 4AF 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:43:35.210 UTC 4B0 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4B1 258] 143 _paivac.info: validating all ipv6 controls for Ethernet3/2
+[04/09/26 20:43:35.210 UTC 4B2 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:43:35.210 UTC 4B3 258] CLEAN UP VRF
+[04/09/26 20:43:35.210 UTC 4B4 258] 144 _paivac.info: validating all ipv6 controls for Ethernet3/3
+[04/09/26 20:43:35.210 UTC 4B5 258] 18 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:43:35.210 UTC 4B6 258] 18 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:43:35.210 UTC 4B7 258] 9 _pd6d.wAr.fin: PnP DNS ipv6 discovery not successful
+[04/09/26 20:43:37.217 UTC 4B8 258] 9 _pc4d.info: Starting PnP CCO ipv4 discovery
+[04/09/26 20:43:37.217 UTC 4B9 258] 17 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:43:37.217 UTC 4BA 258] 17 _picw.don: NO CCO wait process exists.
+[04/09/26 20:43:37.217 UTC 4BB 258] 17 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:43:55.241 UTC 4BC 258] 17 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:43:55.241 UTC 4BD 258] 9 _pc4d.don: PnP CCO ipv4 discovery not successful
+[04/09/26 20:43:57.245 UTC 4BE 258] 9 _pc6d.info: Starting PnP CCO ipv6 discovery
+[04/09/26 20:43:57.245 UTC 4BF 258] 18 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:43:57.245 UTC 4C0 258] 18 _picw.don: NO CCO wait process exists.
+[04/09/26 20:43:57.245 UTC 4C1 258] 18 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:43:57.245 UTC 4C2 258] 18 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:43:57.245 UTC 4C3 258] 9 _pc6d.don: PnP CCO ipv6 discovery not successful
+[04/09/26 20:43:59.254 UTC 4C4 258] 9 _pnd.snd: starting NAPP discovery
+[04/09/26 20:43:59.254 UTC 4C5 258] 9 _sisfn.sis: Setting interface state for NAPP
+[04/09/26 20:43:59.254 UTC 4C6 258] 9 _ppxl.xpc: pnp_pxc_xmt_process created. listener_pid=74
+[04/09/26 20:43:59.254 UTC 4C7 3] 9 _ppnw.don: New packet workspace 0xED0C9E60
+[04/09/26 20:43:59.254 UTC 4C8 3] 9 _ppcrs.don: done
+[04/09/26 20:43:59.254 UTC 4C9 74] 9 _ppxl.esl: Entering sending loop.
+[04/09/26 20:43:59.254 UTC 4CA 74] 9 _ppxl.spl: str_port_len=5, client_port_no=65330, str_client_ip_len=7 pxy_client_ip = 0.0.0.0
+[04/09/26 20:43:59.254 UTC 4CB 74] 9 _ppxl.hlo: String hello = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:65330OP157:0.0.0.0
+[04/09/26 20:43:59.254 UTC 4CC 74] 9 _ppxl.rst: sendto returns 75
+[04/09/26 20:43:59.254 UTC 4CD 74] 9 _ppxl.sdt: PROXY CLIENT: sent data = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:65330OP157:0.0.0.0
+[04/09/26 20:44:59.262 UTC 4CE 74] 9 _pprc.wAr.dlr: setting FAIL discovery
+[04/09/26 20:44:59.262 UTC 4CF 74] 9 _ppxl.don - Killing proxy client sending and receiving processes
+[04/09/26 20:44:59.262 UTC 4D0 74] 9 _str.info.: Timeout status response sent for client id=[PID:Unix,VID:,SN:67109056], data=[OPRESPSTATUS:OP1125:PID:Unix,VID:,SN:67109056OP123:1.0OP13OPTRANSS19:TRANSACTION TIMEOUTOPSTATUS33:PROXY CLIENT RETRY COUNT EXCEEDEDOPERRMSG75:Proxy client retry count exceeded. Proxy client process is no longer active]
+[04/09/26 20:44:59.262 UTC 4D1 74] 9 _cpptrs.sop: Socket open succeeded
+[04/09/26 20:44:59.262 UTC 4D2 74] 9 _dpptrs.don: Closing socket
+[04/09/26 20:44:59.262 UTC 4D3 74] 9 _ppxl.sle: Sending loop exited.
+[04/09/26 20:44:59.262 UTC 4D4 74] 9 _ppxc.soc: Closing socket
+[04/09/26 20:44:59.262 UTC 4D5 74] 9 _ppxc.don: Killing process
+[04/09/26 20:44:59.262 UTC 4D6 258] 9 _pwon.bev: Received NAPP complete status
+[04/09/26 20:45:01.270 UTC 4D7 258] Info: PnP profile configuration was unsuccessful
+[04/09/26 20:45:01.270 UTC 4D8 258] 9 _pdcr.def: PnP discovery failed on 9
+[04/09/26 20:45:11.276 UTC 4D9 258] Info: Startup config does not exists
+[04/09/26 20:45:11.276 UTC 4DA 258] Platform discovery not required
+[04/09/26 20:45:11.276 UTC 4DB 258] 1 spd.drc: PnP Discovery trial number[10]
+[04/09/26 20:45:11.276 UTC 4DC 258] 1 spd.rai: Restarting autoinstall
+[04/09/26 20:45:21.283 UTC 4DD 258] 1 spd.idm: Initiating PnP discovery manager
+[04/09/26 20:45:21.283 UTC 4DE 258] Info: PNP discovery reqd - DHCP Reqd:1
+
+[04/09/26 20:45:21.283 UTC 4DF 258] 10 _pawpc.info: waiting for autoinstall
+[04/09/26 20:45:21.283 UTC 4E0 258] 10 _pawpc.info: Autoinstall wait process is already running
+[04/09/26 20:50:21.285 UTC 4E1 258] 10 _pawpc.info: PnP autoinstall exceeded timeout (300) seconds
+[04/09/26 20:50:21.285 UTC 4E2 258] 10 _paptc.don: autoinstall timer cleaned up
+[04/09/26 20:50:21.285 UTC 4E3 258] 10 _pddio.err.pro: no op43 discovered
+[04/09/26 20:50:21.285 UTC 4E4 258] cant discover via dhcp ipv4 op43
+[04/09/26 20:50:21.285 UTC 4E5 258] 10 _pdh4d.wAr.fin: PnP DHCP ipv4 discovery not successful
+[04/09/26 20:50:23.288 UTC 4E6 258] 10 _pddio.pro: no op17 discovered
+[04/09/26 20:50:23.288 UTC 4E7 258] cant discover via dhcp ipv6 op17
+[04/09/26 20:50:23.288 UTC 4E8 258] 10 _pdh6d.wAr.fin: PnP DHCP ipv6 discovery not successful
+[04/09/26 20:50:25.293 UTC 4E9 258] 10 _pd4d.info: Starting PnP DNS ipv4 discovery
+[04/09/26 20:50:25.293 UTC 4EA 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4EB 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:50:25.293 UTC 4EC 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4ED 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:50:25.293 UTC 4EE 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4EF 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:50:25.293 UTC 4F0 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4F1 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:50:25.293 UTC 4F2 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4F3 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:50:25.293 UTC 4F4 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4F5 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:50:25.293 UTC 4F6 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4F7 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:50:25.293 UTC 4F8 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4F9 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:50:25.293 UTC 4FA 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4FB 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:50:25.293 UTC 4FC 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4FD 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:50:25.293 UTC 4FE 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 4FF 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:50:25.293 UTC 500 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 501 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:50:25.293 UTC 502 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 503 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:50:25.293 UTC 504 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 505 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:50:25.293 UTC 506 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 507 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:50:25.293 UTC 508 258] CLEAN UP VRF
+[04/09/26 20:50:25.293 UTC 509 258] 19 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:50:25.293 UTC 50A 258] 19 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:50:25.293 UTC 50B 258] 10 _pd4d.wAr.fin: PnP DNS ipv4 discovery not successful
+[04/09/26 20:50:27.296 UTC 50C 258] 10 _pd6d.info: Starting PnP DNS ipv6 discovery
+[04/09/26 20:50:27.296 UTC 50D 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 50E 258] 145 _paivac.info: validating all ipv6 controls for Ethernet0/0
+[04/09/26 20:50:27.296 UTC 50F 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet0/0]
+[04/09/26 20:50:27.296 UTC 510 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 511 258] 146 _paivac.info: validating all ipv6 controls for Ethernet0/1
+[04/09/26 20:50:27.296 UTC 512 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet0/1]
+[04/09/26 20:50:27.296 UTC 513 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 514 258] 147 _paivac.info: validating all ipv6 controls for Ethernet0/2
+[04/09/26 20:50:27.296 UTC 515 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet0/2]
+[04/09/26 20:50:27.296 UTC 516 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 517 258] 148 _paivac.info: validating all ipv6 controls for Ethernet0/3
+[04/09/26 20:50:27.296 UTC 518 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet0/3]
+[04/09/26 20:50:27.296 UTC 519 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 51A 258] 149 _paivac.info: validating all ipv6 controls for Ethernet1/0
+[04/09/26 20:50:27.296 UTC 51B 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet1/0]
+[04/09/26 20:50:27.296 UTC 51C 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 51D 258] 150 _paivac.info: validating all ipv6 controls for Ethernet1/1
+[04/09/26 20:50:27.296 UTC 51E 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet1/1]
+[04/09/26 20:50:27.296 UTC 51F 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 520 258] 151 _paivac.info: validating all ipv6 controls for Ethernet1/2
+[04/09/26 20:50:27.296 UTC 521 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet1/2]
+[04/09/26 20:50:27.296 UTC 522 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 523 258] 152 _paivac.info: validating all ipv6 controls for Ethernet1/3
+[04/09/26 20:50:27.296 UTC 524 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet1/3]
+[04/09/26 20:50:27.296 UTC 525 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 526 258] 153 _paivac.info: validating all ipv6 controls for Ethernet2/0
+[04/09/26 20:50:27.296 UTC 527 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet2/0]
+[04/09/26 20:50:27.296 UTC 528 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 529 258] 154 _paivac.info: validating all ipv6 controls for Ethernet2/1
+[04/09/26 20:50:27.296 UTC 52A 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet2/1]
+[04/09/26 20:50:27.296 UTC 52B 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 52C 258] 155 _paivac.info: validating all ipv6 controls for Ethernet2/2
+[04/09/26 20:50:27.296 UTC 52D 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet2/2]
+[04/09/26 20:50:27.296 UTC 52E 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 52F 258] 156 _paivac.info: validating all ipv6 controls for Ethernet2/3
+[04/09/26 20:50:27.296 UTC 530 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet2/3]
+[04/09/26 20:50:27.296 UTC 531 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 532 258] 157 _paivac.info: validating all ipv6 controls for Ethernet3/0
+[04/09/26 20:50:27.296 UTC 533 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet3/0]
+[04/09/26 20:50:27.296 UTC 534 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 535 258] 158 _paivac.info: validating all ipv6 controls for Ethernet3/1
+[04/09/26 20:50:27.296 UTC 536 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet3/1]
+[04/09/26 20:50:27.296 UTC 537 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 538 258] 159 _paivac.info: validating all ipv6 controls for Ethernet3/2
+[04/09/26 20:50:27.296 UTC 539 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet3/2]
+[04/09/26 20:50:27.296 UTC 53A 258] CLEAN UP VRF
+[04/09/26 20:50:27.296 UTC 53B 258] 160 _paivac.info: validating all ipv6 controls for Ethernet3/3
+[04/09/26 20:50:27.296 UTC 53C 258] 20 _pddd.info: Domain Name [-] on Interface [Ethernet3/3]
+[04/09/26 20:50:27.296 UTC 53D 258] 20 _pddd.wAr.dna: cant obtain good domain name from any interface
+[04/09/26 20:50:27.296 UTC 53E 258] 10 _pd6d.wAr.fin: PnP DNS ipv6 discovery not successful
+[04/09/26 20:50:29.296 UTC 53F 258] 10 _pc4d.info: Starting PnP CCO ipv4 discovery
+[04/09/26 20:50:29.296 UTC 540 258] 19 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:50:29.296 UTC 541 258] 19 _picw.don: NO CCO wait process exists.
+[04/09/26 20:50:29.296 UTC 542 258] 19 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:50:47.310 UTC 543 258] 19 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:50:47.310 UTC 544 258] 10 _pc4d.don: PnP CCO ipv4 discovery not successful
+[04/09/26 20:50:49.314 UTC 545 258] 10 _pc6d.info: Starting PnP CCO ipv6 discovery
+[04/09/26 20:50:49.314 UTC 546 258] 20 _pcdd.ciw: Check if CCO is waiting
+[04/09/26 20:50:49.314 UTC 547 258] 20 _picw.don: NO CCO wait process exists.
+[04/09/26 20:50:49.314 UTC 548 258] 20 _pcdd.orc: CCO is NOT waiting. Trying CCO discovery
+[04/09/26 20:50:49.314 UTC 549 258] 20 _pcdd.eRr.rai: Hostname resolution failed
+[04/09/26 20:50:49.314 UTC 54A 258] 10 _pc6d.don: PnP CCO ipv6 discovery not successful
+[04/09/26 20:50:51.323 UTC 54B 258] 10 _pnd.snd: starting NAPP discovery
+[04/09/26 20:50:51.323 UTC 54C 258] 10 _sisfn.sis: Setting interface state for NAPP
+[04/09/26 20:50:51.323 UTC 54D 258] 10 _ppxl.xpc: pnp_pxc_xmt_process created. listener_pid=74
+[04/09/26 20:50:51.324 UTC 54E 3] 10 _ppnw.don: New packet workspace 0xED0C9E60
+[04/09/26 20:50:51.324 UTC 54F 3] 10 _ppcrs.don: done
+[04/09/26 20:50:51.324 UTC 550 74] 10 _ppxl.esl: Entering sending loop.
+[04/09/26 20:50:51.324 UTC 551 74] 10 _ppxl.spl: str_port_len=5, client_port_no=49674, str_client_ip_len=7 pxy_client_ip = 0.0.0.0
+[04/09/26 20:50:51.324 UTC 552 74] 10 _ppxl.hlo: String hello = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:49674OP157:0.0.0.0
+[04/09/26 20:50:51.324 UTC 553 74] 10 _ppxl.rst: sendto returns 75
+[04/09/26 20:50:51.324 UTC 554 74] 10 _ppxl.sdt: PROXY CLIENT: sent data = OP1125:PID:Unix,VID:,SN:67109056OP124:UnixOP133:1.0OP145:49674OP157:0.0.0.0
+[04/09/26 20:51:51.328 UTC 555 74] 10 _pprc.wAr.dlr: setting FAIL discovery
+[04/09/26 20:51:51.328 UTC 556 74] 10 _ppxl.don - Killing proxy client sending and receiving processes
+[04/09/26 20:51:51.328 UTC 557 74] 10 _str.info.: Timeout status response sent for client id=[PID:Unix,VID:,SN:67109056], data=[OPRESPSTATUS:OP1125:PID:Unix,VID:,SN:67109056OP123:1.0OP13OPTRANSS19:TRANSACTION TIMEOUTOPSTATUS33:PROXY CLIENT RETRY COUNT EXCEEDEDOPERRMSG75:Proxy client retry count exceeded. Proxy client process is no longer active]
+[04/09/26 20:51:51.328 UTC 558 74] 10 _cpptrs.sop: Socket open succeeded
+[04/09/26 20:51:51.328 UTC 559 74] 10 _dpptrs.don: Closing socket
+[04/09/26 20:51:51.328 UTC 55A 74] 10 _ppxl.sle: Sending loop exited.
+[04/09/26 20:51:51.328 UTC 55B 74] 10 _ppxc.soc: Closing socket
+[04/09/26 20:51:51.328 UTC 55C 74] 10 _ppxc.don: Killing process
+[04/09/26 20:51:51.328 UTC 55D 258] 10 _pwon.bev: Received NAPP complete status
+[04/09/26 20:51:53.328 UTC 55E 258] Info: PnP profile configuration was unsuccessful
+[04/09/26 20:51:53.328 UTC 55F 258] 10 _pdcr.def: PnP discovery failed on 9
+[04/09/26 20:52:03.332 UTC 560 258] Info: Startup config does not exists
+[04/09/26 20:52:03.332 UTC 561 258] Platform discovery not required
+[04/09/26 20:52:03.332 UTC 562 258] 1 spd.drc: PnP Discovery trial number[11]
+[04/09/26 20:52:03.332 UTC 563 258] 1 spd.rai: Restarting autoinstall
+[04/09/26 20:52:13.336 UTC 564 258] 1 spd.idm: Initiating PnP discovery manager
+[04/09/26 20:52:13.336 UTC 565 258] Info: PNP discovery reqd - DHCP Reqd:1
+
+[04/09/26 20:52:13.336 UTC 566 258] 11 _pawpc.info: waiting for autoinstall
+[04/09/26 20:52:13.336 UTC 567 258] 11 _pawpc.info: Autoinstall wait process is already running
+[04/09/26 20:57:11.059 UTC 568 3] 1 _pnwms.info: System write memory start (PT=4418600).
+[04/09/26 20:57:11.096 UTC 569 3] 1 _pnwmd.info: System write memory done (PT=4418637).
+[04/09/26 20:57:11.096 UTC 56A 3] 1 _pwmh.info: System write memory done (PT=4418637).
+[04/09/26 20:57:11.096 UTC 56B 3] Setting pnpa pnp_start_cfg_empty_flag var to FALSE
+[04/09/26 20:57:13.336 UTC 56C 258] 11 _pawpc.info: PnP autoinstall exceeded timeout (300) seconds
+[04/09/26 20:57:13.336 UTC 56D 258] 11 _paptc.don: autoinstall timer cleaned up
+[04/09/26 20:57:13.336 UTC 56E 258] 82 _pmaocwi.uec: User has entered console. Not retrying PnP.
+[04/09/26 20:57:13.336 UTC 56F 258] Info: PnP profile configuration was unsuccessful
+[04/09/26 20:57:13.336 UTC 570 258] 11 _pdcr.acw: PnP discovery aborted by config wizard
+[04/09/26 20:57:13.336 UTC 571 258] 1 spd.dle: PnP Discovery Loop exited on 1.11th run
+[04/09/26 20:57:13.336 UTC 572 258] 1 _pdfdnc.don: last_dnc_str=[-]
+[04/09/26 20:57:13.336 UTC 573 258] 1 _pbsnmcc.info: no more cw check Yes
+[04/09/26 20:57:13.336 UTC 574 258] 1 _pawfprts.ok: Found Press Return to Start (wait=0 sec)
+[04/09/26 20:57:13.337 UTC 575 258] 1 _pawffsr.ok: File System ready (wait=0 sec)
+[04/09/26 20:57:15.349 UTC 576 258] 1 _paosst.ok: pnp-tech-time present (size= 34, rc=0)
+[04/09/26 20:57:15.351 UTC 577 258] 1 _paate.info: _pgss.info: Cant start SUDI pki session on this device
+[04/09/26 20:57:15.352 UTC 578 258] Can not get RF op mode after 2 retries.
+487 entries printed
+
+
+------------------ show pnp history ------------------
+
+
+PnP Job History:1, T:4422900, QS:98
+-f1- T:51, Job 1:PnP Config-Change Service, Elapsed:1490 ms, Status: Failed, -: Running Config Change Aborted
+-f1- T:52, Job 2:PnP Config-Change Service, Elapsed:1491 ms, Status: Failed, -: Running Config Change Aborted
+-f1- T:10040, Job 3:PnP Config-Change Service, Elapsed:11479 ms, Status: Failed, -: Running Config Change Aborted
+-f1- T:300053, Job 4:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:302053, Job 5:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:304060, Job 6:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:306069, Job 7:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:326090, Job 8:PnP CCO Discovery Service, Elapsed:18017 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:328091, Job 9:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:390103, Job 10:PnP NAPP Discovery Service, Elapsed:60004 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:392103, Job 11:PnP Bootstrap Service, Elapsed:392054 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:392103, Job 12:PnP Discovery Service, Elapsed:392054 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:712111, Job 13:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:714123, Job 14:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:716129, Job 15:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:718132, Job 16:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:738169, Job 17:PnP CCO Discovery Service, Elapsed:18028 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:740173, Job 18:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:802181, Job 19:PnP NAPP Discovery Service, Elapsed:60003 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:804186, Job 20:PnP Bootstrap Service, Elapsed:402083 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:804186, Job 21:PnP Discovery Service, Elapsed:402083 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:1124204, Job 22:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:1126216, Job 23:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:1128216, Job 24:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:1130224, Job 25:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:1150253, Job 26:PnP CCO Discovery Service, Elapsed:18024 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:1152260, Job 27:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:1214265, Job 28:PnP NAPP Discovery Service, Elapsed:60000 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:1216269, Job 29:PnP Bootstrap Service, Elapsed:402078 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:1216269, Job 30:PnP Discovery Service, Elapsed:402078 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:1536278, Job 31:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:1538290, Job 32:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:1540295, Job 33:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:1542299, Job 34:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:1562336, Job 35:PnP CCO Discovery Service, Elapsed:18025 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:1564343, Job 36:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:1626352, Job 37:PnP NAPP Discovery Service, Elapsed:60002 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:1628360, Job 38:PnP Bootstrap Service, Elapsed:402087 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:1628361, Job 39:PnP Discovery Service, Elapsed:402088 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:1948369, Job 40:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:1950369, Job 41:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:1952374, Job 42:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:1954381, Job 43:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:1974404, Job 44:PnP CCO Discovery Service, Elapsed:18018 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:1976411, Job 45:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:2038424, Job 46:PnP NAPP Discovery Service, Elapsed:60004 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:2040433, Job 47:PnP Bootstrap Service, Elapsed:402064 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:2040433, Job 48:PnP Discovery Service, Elapsed:402064 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:2360449, Job 49:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:2362458, Job 50:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:2364460, Job 51:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:2366469, Job 52:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:2386477, Job 53:PnP CCO Discovery Service, Elapsed:18008 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:2388481, Job 54:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:2450498, Job 55:PnP NAPP Discovery Service, Elapsed:60008 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:2452507, Job 56:PnP Bootstrap Service, Elapsed:402069 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:2452507, Job 57:PnP Discovery Service, Elapsed:402069 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:2772522, Job 58:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:2774532, Job 59:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:2776546, Job 60:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:2778559, Job 61:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:2798586, Job 62:PnP CCO Discovery Service, Elapsed:18025 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:2800590, Job 63:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:2862601, Job 64:PnP NAPP Discovery Service, Elapsed:60005 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:2864611, Job 65:PnP Bootstrap Service, Elapsed:402101 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:2864611, Job 66:PnP Discovery Service, Elapsed:402101 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:3184624, Job 67:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:3186637, Job 68:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:3188646, Job 69:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:3190654, Job 70:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:3210685, Job 71:PnP CCO Discovery Service, Elapsed:18025 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:3212690, Job 72:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:3274708, Job 73:PnP NAPP Discovery Service, Elapsed:60006 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:3276720, Job 74:PnP Bootstrap Service, Elapsed:402109 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:3276720, Job 75:PnP Discovery Service, Elapsed:402109 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:3596729, Job 76:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:3598733, Job 77:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:3600740, Job 78:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:3602751, Job 79:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:3622782, Job 80:PnP CCO Discovery Service, Elapsed:18024 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:3624786, Job 81:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:3686803, Job 82:PnP NAPP Discovery Service, Elapsed:60008 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:3688811, Job 83:PnP Bootstrap Service, Elapsed:402086 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:3688811, Job 84:PnP Discovery Service, Elapsed:402086 ms, Status: Failed, -: PnP Discovery Loop
+-f1- T:4008826, Job 85:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv4 Discovery
+-f1- T:4010829, Job 86:PnP DHCP Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DHCP ipv6 Discovery
+-f1- T:4012834, Job 87:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv4 Discovery
+-f1- T:4014837, Job 88:PnP DNS Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP DNS ipv6 Discovery
+-f1- T:4034851, Job 89:PnP CCO Discovery Service, Elapsed:18014 ms, Status: Failed, -: PnP CCO ipv4 Discovery
+-f1- T:4036855, Job 90:PnP CCO Discovery Service, Elapsed:1 ms, Status: Failed, -: PnP CCO ipv6 Discovery
+-f1- T:4098869, Job 91:PnP NAPP Discovery Service, Elapsed:60005 ms, Status: Failed, -: PnP NAPP Discovery
+-f1- T:4100869, Job 92:PnP Bootstrap Service, Elapsed:402052 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:4100869, Job 93:PnP Discovery Service, Elapsed:402052 ms, Status: Failed, -: PnP Discovery Loop
+---- T:4417594, Job 94:PnP Config-Change Service, Elapsed:12 ms, Status: Success, -: Running Config Change Done
+---- T:4418637, Job 95:PnP Config-Change Service, Elapsed:37 ms, Status: Success, -: Write Memory Done
+---- T:4418637, Job 96:PnP Config-Change Service, Elapsed:1 ms, Status: Success, -: Write Memory Done
+-f1- T:4420877, Job 97:PnP Bootstrap Service, Elapsed:310004 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:4420877, Job 98:PnP Discovery Service, Elapsed:310004 ms, Status: Failed, -: PnP Discovery Loop
+
+

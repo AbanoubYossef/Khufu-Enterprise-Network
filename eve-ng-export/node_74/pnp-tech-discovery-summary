@@ -1,0 +1,659 @@
+------------------ show pnp time ------------------
+
+PnP Uptime: 302072 ms, Device Uptime: 303 sec, ClockSet:No
+PnP Started after system had restarted: 928 ms
+	1. Setup Start PT: 0 ms, LastPT: 0 ms, Notified:0
+	2. Setup Abort PT: 0 ms, LastPT: 0 ms, Notified:0
+	3. Initial Banner PT: 5052 ms, LastPT: 5052 ms, Notified:2
+	4. Press RETURN PT: 5052 ms, LastPT: 5052 ms, Notified:2
+	5. Stdio Deallocate PT: 0 ms, LastPT: 0 ms, Notified:0
+	6. Write Memory Start PT: 0 ms, LastPT: 0 ms, Notified:0
+	7. Write Memory Done PT: 0 ms, LastPT: 0 ms, Notified:0
+	8. Write Erase PT: 0 ms, LastPT: 0 ms, Notified:0
+	9. PnP Subsystem Init PT: 1 ms, LastPT: 0 ms, Notified:1
+	10. PnP Discovery Start PT: 51 ms, LastPT: 0 ms, Notified:1
+	11. PnP Discovery Done PT: 0 ms, LastPT: 0 ms, Notified:0
+	12. PnP Save Startup Config Start PT: 0 ms, LastPT: 0 ms, Notified:0
+	13. PnP Save Startup Config Done PT: 0 ms, LastPT: 0 ms, Notified:0
+
+System possibly restarted at 00:37:37 UTC Sun May 17 2026
+Elapsed time between System-Restart and Press-RETURN: 5980 ms
+
+
+------------------ show pnp summary ------------------
+
+PnP Schema Version: 1.0, Baseline Tracking: rel22.1.20170217
+Device UDI: PID:Unix,VID:,SN:67109024
+UDI Checking: Yes
+SID: AuthOnly:No, MustValidate:No, MustRenew:No
+Security Enforced: No, PostReloadPriv'd Profile: N/A
+SUDI Certificate: N/A
+Device SUDI: N/A
+
+------------------ show pnp udi tracking ---------
+
+Best UDI:[-]
+Good UDI:[PID:Unix,VID:,SN:67109024]
+Incomplete UDI:[-]
+UDI by Master Registry:[]
+UDI by Entity MIBS:[]
+UDI by Platform Registry:[PID:Unix,VID:,SN:67109024]
+
+Platform PID:[Unix]
+MotherBoard PID:[-]
+Platform VID:[-]
+
+------------------ show pnp image information ---------
+
+Version=[15.2(CML_NIGHTLY_20180510)FLO_DSGS7]
+Image File=[unix:/opt/unetlab/addons/iol/bin/i86bi_LinuxL2-AdvEnterpriseK9-M_152_], Hash=[-], Size=0 bytes
+ReturnToRomReason=[reload]
+Boot Variable=[-], LdrVariable=[-]
+Config Variable=[-], Register=[0x0], RegNextBoot=[]
+
+------------------ show pnp hardware info ---------
+
+Host name:[DMZ-SW-1]
+Vendor:[Linux]
+Platform name:[Unix]
+Processor type:[Intel-x86]
+Hardware revision string:[-]
+Main memory size in bytes: 943629488
+I/O memory size in bytes: 0
+Board ID:[67109024]
+Board rework:[-]
+Processor revision:[-]
+Midplane revision:[-]
+Device Type:[-]
+Location:[-]
+
+------------------ show pnp file system info ---------
+
+FS Query: Count:2, Elapsed Time:0, Last Time:0, Worst Time:0 sec
+File System: Total:2, Last Total:2
+
+Filesystem unix:
+	Name:[unix], Type:[disk]
+	Local buffer Size in bytes: 2147479552, FreeSize in bytes: 2147479552
+	Read flag:1, Write flag: 1
+
+Filesystem nvram:
+	Name:[nvram], Type:[nvram]
+	Local buffer Size in bytes: 524288, FreeSize in bytes: 523212
+	Read flag:1, Write flag: 1
+
+------------------ show pnp stack information ---------
+
+Is stackable: No
+--------------- show pnp server tracking ---------------
+
+Server Issues: OK-to-ignore:Yes, Total Ignored:0
+Server Possible Retry Count:0, Critical Issues Count:0
+Last Issue Outstanding:No, Found on Profile:[-]
+
+-------------- show pnp config tracking ---------------
+
+Config Monitor: Off, Switched: 2
+Config Control Level:[Basic-Check], Last-ConfControl:[Basic-Check]
+Config Retry: 300, Interval: 1000 ms
+Config Reserved By:[-], Last-ConfReserve:[-]
+Startup Config: Not Found, Write Started: 0, Done: 0, PID: 0, Last-PID: 0
+Running Config: Not Locked, Safe Now: Yes, CLI Changed: 176, Bulk Count: 4, Last Delta: 176, PID: 3, Last-PID: 194
+Config Ext Service: Data: No, File: No
+
+-------------- show pnp ha tracking ---------------
+
+HA Presence Checking: No, RF Support Yes
+RF Op-Mode Registry: No, State: 0
+Config-Sync Registry: No, State: -
+Standby Notify Hot: 0, Cold: 0
+
+-------------- show pnp bootstrap tracking ---------------
+
+Bootstrap Handlers Count:10 
+Notifications: Inited:1, Started:1, Stopped:1, Terminated:0 
+LastTermination By:0.[PnP Discovery Manager], Reason:0.[-] 
+PrevLastTermination By:0.[PnP Discovery Manager], Reason:0.[-] 
+
+Interface Bringup: Total:0
+LastBringup By:0.[PnP Discovery Manager], InterfaceName:[-]
+PrevLastBringup By:0.[PnP Discovery Manager], InterfaceName:[-]
+
+Handler.0:[PnP Discovery Manager]: Inited:1, Started:1, Stopped:1, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:5.[Config Wizard], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.1:[Config Wizard]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.2:[Auto Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.3:[Smart Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.4:[USB Loader]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.5:[CNS Discovery Agent]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.6:[WebUI Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.7:[SMI Director]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.8:[AP Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+Handler.9:[AN Installer]: Inited:0, Started:0, Stopped:0, OKToRun:Yes, Running:No
+  Terminate Now:No, Issued:0, Noted:0, Ignored:0, LastReason:0.[-], PrevLastReason:0.[-]
+  Interface Bringup: Issued:0, Noted:0, Ignored:0
+
+------------------ show pnp discovery -----------------
+
+
+Auto-Install: Started: 1, Done: 0, PID: 0, Last-PID: 0
+DHCP Auto-Install: Registry: Yes, Running: No, IP-Resolved: No
+Network Download: Enabled: No, Loaded: No
+Host Download: Enabled: No, Loaded: No
+PnP Auto-Wait: Complete: No, BT-Stopped: Yes, PID: 176, Last-PID: 176
+
+PnP Auto-Install IPv6 control:0, lastControl:0, TotalValidated:0
+	Auto Interface Bringup On:No, Last:No
+	Auto Unicast Routing On:No, Last:No, Enabled:No, Check:0, Ignored:0
+	Auto IPv6 Enable On:No, Last:No, Enabled:No, Check:0, Ignored:0
+	Auto Address DHCP On:No, Last:No, Enabled:No, Check:0, Ignored:0
+		DHCP Address Monitor Added:No, Notified:0, LastInterfaceNotified:[-]
+	Auto Address Auto Config Default On:No, Last:No, Enabled:No, Check:0, Ignored:0
+	Auto DHCP Request Vendor On:No, Last:No, Enabled:No, Check:0, Ignored:0
+	Auto DNS Set Domain On:No, Last:No
+
+Discovery IPv4 Goes First:Yes, IPv6 OKtoRun:Yes
+Time in ms: Method-Interval:1000, Loop-Interval:10000, Hello-Wait:10000, NAPP-Wait:60000 
+VRF Checked:No, Name:[-] 
+Active Discovery Methods:7 
+Method.1: PnP DHCP ipv4 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.2: PnP DHCP ipv6 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.3: PnP DNS ipv4 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.4: PnP DNS ipv6 Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.5: PnP CCO ipv4 Discovery, Timeout:60 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.6: PnP CCO ipv6 Discovery, Timeout:60 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+Method.7: PnP NAPP Discovery, Timeout:0 sec, RetryPerLoop:0, MaxLoopAllowed:-1, OKToReport:Yes
+PnP Discovery: PFD:[-], Run Count: 1, Status: Finished, Last Run: Unknown
+
+PnP DHCP IPv6 Discovery: InterfaceName:[-] Op17-Text:[-], Last-Op17-Text:[-]
+PnP DHCP IPv4 Discovery: InterfaceName:[-] Op43-Text:[-], Last-Op43-Text:[-]
+
+PnP DNS Discovery:
+	Domain Name Cache: Notified:0, Active:[-], Last:[-]
+	DNS Server Cache: Notified:0, Active:[-], OptLen=0
+	Last DNS Server Cache: [-], LastOptLen=0
+ - DNS Resolution Stats:
+	Interface Lookup: Total:0, Skipped:0, OK:0, Failed:0
+	Resolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Unresolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Domain Resolved:0, Unresolved:0
+	Hostname Resolved:0, Unresolved:0
+	Trustpool Resolved:0, Unresolved:0
+	NTP Server Resolved:0, Unresolved:0
+
+PnP CCO Discovery: Timer Running: No
+CCO Trustpool URL:[http://devicehelper.cisco.com/ca/trustpool]
+CCO PnP Server:[devicehelper.cisco.com], Resolved:No, IPv6:No
+CCO NTP Server:[time-pnp.cisco.com], Resolved:No, IPv6:No
+ - DNS Resolution Stats:
+	Interface Lookup: Total:0, Skipped:0, OK:0, Failed:0
+	Resolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Unresolved Count: Total:0, IPv4:0, IPv6:0, IPany:0
+	Domain Resolved:0, Unresolved:0
+	Hostname Resolved:0, Unresolved:0
+	Trustpool Resolved:0, Unresolved:0
+	NTP Server Resolved:0, Unresolved:0
+PnP NAPP Discovery: Running: No
+PnP NAPP PID: pxd: -1, pxc: -1, pxc_xmt: -1
+PnP WebUI Discovery: Enabled: No, Allowed: Yes
+PnP WebUI Config: IP: No, DHCP: No, DNS: No, HTTP: No
+
+
+------------------ show pnp ca bundles ------------------
+
+PnP NTP/SNTP Sync Total:0, Ignored:0, OK:0, Failed:0
+PnP Trustpool Backup Total:0, OK:0, Failed:0
+	Validated:0, Invalidated:0
+PnP Trustpool Install Total:0, OK:0, Failed:0
+PnP CA Bundle Validation Total:0, OK:0, Failed:0
+PnP CA Bundle Clenup Total:0, OK:0, Failed:0
+
+PnP CCO Trustpool: OKToBackup:Yes
+	Backup Total:0, OK:0, Failed:0
+	Validated=0, Invalidated:0, Tolerance=10
+	Current Backup Size:0 bytes, FilePath:[-], Source:[-]
+	Last Backup Size:0 bytes, FilePath:[-], Source:[-]
+
+PnP DNS Trustpool: OKToBackup:Yes
+	Backup Total:0, OK:0, Failed:0
+	Validated:0, Invalidated:0, Tolerance:10
+	Current Backup Size:0 bytes, FilePath:[-], Source:[-]
+	Last Backup Size:0 bytes, FilePath:[-], Source:[-]
+
+PnP DHCP Snooping: Supported: Yes, Validation: No, Registry: DHCP: Yes, Vlan: Yes, Trust Interfaces: Yes
+PnP DHCP-Op43: N/A, Ready: No, DHCP-Op60: ciscopnp, Ready: Yes
+
+PnP Proxy Name: none(Not Ready), Associated Profile: none(Not Found) 
+PnP Proxy Service Count: Change=0 Up=0 Down=0 NoOP=0 Fail=0 UDI=0 RSP=0
+
+
+------------------ show pnp profiles ------------------
+
+PnP Profiles: Active:0, Created:0, Deleted:0, Hidden:0
+
+Name            CBType Node     Primary-Path           Primary-Trans  Backup-Trans  
+
+
+------------------ show pnp counters ------------------
+
+
+------------------ show pnp tasks ---------------------
+
+Certificate-Install Task - Never Run
+
+Device-Auth Task - Never Run
+
+Device-Info Task - Never Run
+
+Image-Install Task - Never Run
+
+SMU Task - Never Run
+
+Config-Upgrade Task - Never Run
+
+CLI-Config Task - Never Run
+
+Licensing Task - Never Run
+
+File-Transfer Task - Never Run
+
+Redirection Task - Never Run
+
+CLI-Exec Task - Never Run
+
+Script Task - Never Run
+
+
+---------- show pnp file backup tracking -------------
+
+Last Backup Result:[-]
+Last Src File Path:[-], Size: 0, Checksum=[-]
+Last Src Backup Path:[-], Size: 0
+Last Src Backup Result:[-]
+Total Src Backup Count: 0
+Last Dest File Path:[-], Size: 0
+Last Dest Backup Path:[-]
+Last Dest Backup Result:[-]
+Total Dest Backup Count: 0
+Last Free FS0 Dir Name:[], Free Bytes: 0
+Last Free FS1 Dir Name:[], Free Bytes: 0
+
+------------------ show pnp services ------------------
+
+Service name: PnP Bootstrap Service, Run Count: 1 (S=0/F=1/O=0), Status: Last Run Failed, Elapsed Time: 300005 ms
+Service name: PnP Auto-Install Service, Status: Never Run
+Service name: PnP Discovery Service, Run Count: 1 (S=0/F=1/O=0), Status: Last Run Failed, Elapsed Time: 300005 ms
+Service name: PnP DHCP Discovery Service, Status: Never Run
+Service name: PnP DNS Discovery Service, Status: Never Run
+Service name: PnP Platform Discovery Service, Status: Never Run
+Service name: PnP CCO Discovery Service, Status: Never Run
+Service name: PnP Webui Discovery Service, Status: Never Run
+Service name: PnP NAPP Discovery Service, Status: Never Run
+Service name: PnP SMI Discovery Service, Status: Never Run
+Service name: PnP Capability Service, Status: Never Run
+Service name: PnP Certificate-Install Service, Status: Never Run
+Service name: PnP Config-Change Service, Run Count: 4 (S=1/F=3/O=0), Status: Last Run Success, Elapsed Time: 1667 ms
+Service name: PnP Config-Upgrade Service, Status: Never Run
+Service name: PnP CLI-Config Service, Status: Never Run
+Service name: PnP Device-Info Service, Status: Never Run
+Service name: PnP CLI-Exec Service, Status: Never Run
+Service name: PnP File-Transfer Service, Status: Never Run
+Service name: PnP Image-Install Service, Status: Never Run
+Service name: PnP Licensing Service, Status: Never Run
+Service name: PnP Location Service, Status: Never Run
+Service name: PnP Napp Service, Status: Never Run
+Service name: PnP NappServer Service, Status: Never Run
+Service name: PnP Notify Service, Status: Never Run
+Service name: PnP Proxy Service, Status: Never Run
+Service name: PnP Server redirection Service, Status: Never Run
+Service name: PnP Script Service, Status: Never Run
+Service name: PnP Snmp Service, Status: Never Run
+Service name: PnP Snooping Service, Status: Never Run
+Service name: PnP Syslog Service, Status: Never Run
+Service name: PnP Topology Service, Status: Never Run
+Service name: PnP Device-Auth Service, Status: Never Run
+Service name: PnP Work-Req Service, Status: Never Run
+Service name: PnP Work-Backoff Service, Status: Never Run
+Service name: PnP Response Service, Status: Never Run
+Service name: PnP Fault Service, Status: Never Run
+Service name: PnP Work-Info Service, Status: Never Run
+
+
+---------------- show pnp cert service info ---------------
+
+PnP Cert Service Total:0, OK:0, Fail:0
+Last-Svc-OK:No, Last-Failure:[-]
+
+PnP Trustpool Install: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpool Uninstall: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpoint Install: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+PnP Trustpoint Uninstall: Total:0, OK:0, Fail:0
+	OP-OK:No, Src-Path:[-], Label-Name:[-]
+	Last-OP-OK:No, Last-Src-Path:[-], Last-Label-Name:[-]
+
+
+--------------- show pnp errors tracking ---------------
+
+Service Errors: Total:0
+  Last Service Error: Type:0, Msg:[]
+  Prev-Last Service Error: Type:0, Msg:[]
+
+Config XML Errors: Total:0
+  Last Config Error: Reason:0, Msg:[], RCA:0, Msg:[]
+Exec XML Errors: Total:0
+  Last Exec Error: Reason:0, Msg:[], RCA:0, Msg:[]
+
+
+--------------- show pnp reconfig ---------------
+
+Reconfiguration Malloc:0, Free:0, Reconfig'd:0
+
+-------------- show pnp performance stats -------------
+
+XMLMI and XMLPI Performance Statistics
+
+  PStat: Parser CLI(action_func), type 111, count 239 (ok 239, fault 0, others 0)
+	  ok elapsed (ms) total 512, avg 2, best 1, worst 265, last 1
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Bootstrap Service, type 7601, count 1 (ok 0, fault 1, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 300005, avg 300005, best 300005, worst 300005, last 300005
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Auto-Install Service, type 7602, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Discovery Service, type 7001, count 1 (ok 0, fault 1, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 300005, avg 300005, best 300005, worst 300005, last 300005
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP DHCP Discovery Service, type 7002, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP DNS Discovery Service, type 7003, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Platform Discovery Service, type 7004, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CCO Discovery Service, type 7005, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Webui Discovery Service, type 7006, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP NAPP Discovery Service, type 7007, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP SMI Discovery Service, type 7008, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Capability Service, type 5101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Certificate-Install Service, type 7201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CLI-Config Service, type 5201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Config-Change Service, type 5203, count 4 (ok 1, fault 3, others 0)
+	  ok elapsed (ms) total 1667, avg 1667, best 1667, worst 1667, last 1667
+	  fault elapsed (ms) total 15882, avg 5294, best 1964, worst 11953, last 11953
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Config-Upgrade Service, type 5202, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Device-Info Service, type 5301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP CLI-Exec Service, type 5401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Execute Service, type 5404, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Exec-Shell Parser, type 5402, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Exec-CLI Parser, type 5403, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Fault Service, type 7301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP FileSys Service, type 5501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP File-Transfer Service, type 5502, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Image-Install Service, type 5601, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Licensing Service, type 5701, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Location Service, type 5801, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Management Service, type 5901, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Napp Service, type 6001, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP NappServer Service, type 6002, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Notify Service, type 6101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Proxy Service, type 6201, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Server redirection Service, type 7101, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Reload Service, type 6301, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Response Service, type 7401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Script Service, type 6401, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Snmp Service, type 6501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Snooping Service, type 6601, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Syslog Service, type 6701, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Topology Service, type 6801, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Device-Auth Service, type 7501, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Backoff Service, type 6901, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Req Service, type 6902, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+  PStat: PnP Work-Info Service, type 6903, count 0 (ok 0, fault 0, others 0)
+	  ok elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  fault elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+	  others elapsed (ms) total 0, avg 0, best 0, worst 0, last 0
+
+
+------------------ show pnp trace ------------------
+
+[05/17/26 00:37:38.239 UTC 1 258] 1 _spd.info: System PnP Discovery Start (PT=51).
+[05/17/26 00:37:38.240 UTC 2 258] 1 _pbnbi.info: [PnP Discovery Manager] inited
+[05/17/26 00:37:38.240 UTC 3 258] No platform. No wait
+[05/17/26 00:37:38.240 UTC 4 258] 1 _pbnbs.info: [PnP Discovery Manager] started
+[05/17/26 00:37:38.240 UTC 5 258] Info: Startup config does not exists
+[05/17/26 00:37:38.240 UTC 6 258] Platform discovery not required
+[05/17/26 00:37:38.240 UTC 7 258] 1 spd.drc: PnP Discovery trial number[1]
+[05/17/26 00:37:38.240 UTC 8 258] 1 spd.idm: Initiating PnP discovery manager
+[05/17/26 00:37:38.240 UTC 9 258] Info: PNP discovery reqd - DHCP Reqd:1
+
+[05/17/26 00:37:38.240 UTC A 258] 1 _pawpc.info: waiting for autoinstall
+[05/17/26 00:37:43.240 UTC B 46] 1 _psprn.info: System press RETURN to get started (PT=5052).
+[05/17/26 00:37:43.240 UTC C 46] 1 _psibn.info: System initial banner ready (PT=5052).
+[05/17/26 00:37:43.240 UTC D 46] 2 _psprn.info: System press RETURN to get started (PT=5052).
+[05/17/26 00:37:43.240 UTC E 46] 2 _psibn.info: System initial banner ready (PT=5052).
+[05/17/26 00:42:38.245 UTC F 258] 1 _pawpc.info: PnP autoinstall exceeded timeout (300) seconds
+[05/17/26 00:42:38.245 UTC 10 258] 1 _paptc.don: autoinstall timer cleaned up
+[05/17/26 00:42:38.245 UTC 11 258] 4G CCO Discovery is not supported on this platform
+[05/17/26 00:42:38.245 UTC 12 258] SMI not ready for upgrade yet
+[05/17/26 00:42:38.245 UTC 13 258] No SMI upgrade possible on this device
+[05/17/26 00:42:38.245 UTC 14 258] 2 _pmaocwi.uec: User has entered console. Not retrying PnP.
+[05/17/26 00:42:38.245 UTC 15 258] Info: PnP profile configuration was unsuccessful
+[05/17/26 00:42:38.245 UTC 16 258] 1 _pdcr.acw: PnP discovery aborted by config wizard
+[05/17/26 00:42:38.245 UTC 17 258] 1 _pbnbs.info: [PnP Discovery Manager] stopped, reason:[Config Wizard]
+[05/17/26 00:42:38.245 UTC 18 258] 1 spd.dle: PnP Discovery Loop exited on 1.1th run
+[05/17/26 00:42:38.245 UTC 19 258] 1 _pdfdnc.don: last_dnc_str=[-]
+[05/17/26 00:42:38.245 UTC 1A 258] 1 _pbsnmcc.info: no more cw check Yes
+[05/17/26 00:42:38.245 UTC 1B 258] 1 _pawfprts.ok: Found Press Return to Start (wait=0 sec)
+[05/17/26 00:42:38.246 UTC 1C 258] 1 _pawffsr.ok: File System ready (wait=0 sec)
+[05/17/26 00:42:40.258 UTC 1D 258] 1 _paosst.ok: pnp-tech-time present (size= 35, rc=0)
+[05/17/26 00:42:40.260 UTC 1E 258] 1 _paate.info: _pgss.info: Cant start SUDI pki session on this device
+[05/17/26 00:42:40.261 UTC 1F 258] Can not get RF op mode after 2 retries.
+31 entries printed
+
+
+------------------ show pnp history ------------------
+
+
+PnP Job History:1, T:302076, QS:6
+-f1- T:54, Job 1:PnP Config-Change Service, Elapsed:1964 ms, Status: Failed, -: Running Config Change Aborted
+-f1- T:55, Job 2:PnP Config-Change Service, Elapsed:1965 ms, Status: Failed, -: Running Config Change Aborted
+-f1- T:10043, Job 3:PnP Config-Change Service, Elapsed:11953 ms, Status: Failed, -: Running Config Change Aborted
+---- T:25596, Job 4:PnP Config-Change Service, Elapsed:1667 ms, Status: Success, -: Running Config Change Done
+-f1- T:300057, Job 5:PnP Bootstrap Service, Elapsed:300005 ms, Status: Failed, -: PnP Bootstrap Stop
+-f1- T:300057, Job 6:PnP Discovery Service, Elapsed:300005 ms, Status: Failed, -: PnP Discovery Loop
+
+

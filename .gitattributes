@@ -1,0 +1,4 @@
+*.qcow2 filter=lfs diff=lfs merge=lfs -text
+nvram_* filter=lfs diff=lfs merge=lfs -text
+vlan.dat* filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
