@@ -8,6 +8,16 @@
 
 ---
 
+> ## ⏩ UPDATE — 2026-06-29 (state since this May-26 audit)
+> This audit is a point-in-time record. Several items below have since been **resolved**; the entries here supersede the stale text further down:
+> - **DMZ-SW-1 PVLAN (items 3.4, 5.6):** ✅ **RESOLVED** — the private VLAN (primary 100 / isolated 101) is now fully **operational and live-verified (2026-06-21)**. Server ports are PVLAN-isolated, the firewall uplink is promiscuous; web↔mail is blocked while web→gateway egresses. The earlier failure was an incomplete apply (VLAN 101 was never created).
+> - **WireGuard (item 4.7):** ✅ **OBSOLETE** — WireGuard was retired; the branch and remote-access VPNs now terminate as **IPsec/IKEv2** on the Palo Alto PA-VM, so the MASQUERADE-removal task no longer applies.
+> - **Device count (item 5.7):** ✅ **RESOLVED** — the stale Section G4 (FTDv) doc was removed; the authoritative count is **80**.
+> - **Duplicate docs (item 5.2):** ✅ **DONE** — superseded/duplicate section files removed (G4 FTDv, G1 WireGuard branch, v19→v21 Maps & DMZ, May-26 PA-VM summary).
+> - **IDS & Kali connectivity:** both no longer use a direct cloud NIC; they reach the internet **through the campus network** (so their traffic is monitored). Kali sits on the **IT-Admin VLAN 113** for end-to-end detection testing.
+
+---
+
 # SECTION 1 — APPLIED AND VERIFIED ✅ (18 items)
 
 All changes below are confirmed in live running-configs and saved to NVRAM.
@@ -183,6 +193,7 @@ write memory
 ```
 
 ## 3.4 DMZ-SW-1 PVLAN Fix (Significant)
+> **✅ RESOLVED 2026-06-21** — PVLAN isolation is now operational and verified (VLAN 101 created; web↔mail blocked, web→gateway works). The original analysis below is kept for context.
 - **Problem:** Documentation claims PVLAN isolation but it's not functional
 - VLAN 101 (isolated) referenced in `private-vlan association 101` but never defined
 - Server ports use `switchport access vlan 100` not `switchport private-vlan host-association`

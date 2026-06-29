@@ -1,6 +1,7 @@
 # HORUS Project — Configuration Status v21
-> **Last Updated: May 26, 2026**
+> **Last Updated: June 29, 2026**
 > **v21: FTDv replaced by IntFW (IOSv ZBF), TACACS/RADIUS removed, all audit fixes applied**
+> **v21+ (2026-06-29):** DMZ private-VLAN isolation now **operational & verified**; branch + remote-access VPN is **IPsec/IKEv2** on the PA-VM (WireGuard retired); **IDS + Kali route to the internet through the campus network** (out-of-band cloud NIC removed — Kali on IT-Admin VLAN 113 for detection testing); duplicate/superseded config docs removed.
 
 ---
 
@@ -58,8 +59,8 @@
 - uRPF removed on Edge-R1 (anti-spoofing ACL sufficient)
 
 ### DMZ-SW-1
-- VLAN 100 (flat — PVLANs not functional due to IOL limitation)
-- 6 active ports + blackhole
+- Private VLAN: primary 100 (DMZ-Primary) + isolated 101 — **isolation OPERATIONAL & verified (2026-06-21)**: server ports are PVLAN-isolated hosts, firewall uplink is promiscuous (web↔mail blocked, web→gateway egresses)
+- Firewall uplink + 4 DMZ servers (Web/Mail/Honeypot/Log) + blackhole
 
 ### DMZ Servers
 | Server | IP | Services | Status |
@@ -127,12 +128,12 @@
 
 | Item | Notes |
 |------|-------|
-| DMZ-SW-1 PVLANs | Not functional — VLAN 101 undefined, server ports use flat VLAN 100 |
 | Prometheus DMZ targets | Add on IDS VM when available |
 | Grafana DMZ dashboard | Create on IDS VM |
 | SrvSW1 static /32 routes | 10 host routes to SrvSW2 — verify intent |
-| Phase numbering | Collisions in D22-24 vs E22-24, F28 vs E28, F33 vs G33 |
-| Device count | Network Maps says 80, Section G4 says 76 — correct is 80 |
+| Phase numbering | Per-section collisions in source docs (D22-24 vs E22-24, F28 vs E28, F33 vs G33); the thesis renumbers globally 1–44 |
+
+> **Resolved since v21:** DMZ-SW-1 PVLAN isolation is now operational (was "not functional"); device count is **80** (the stale Section G4/FTDv doc that said 76 has been removed).
 
 ---
 
