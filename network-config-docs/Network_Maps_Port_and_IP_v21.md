@@ -388,13 +388,27 @@
 | TACACS Server | 10.40.0.60 | 40 | /24 | 10.40.0.252 | SW-Sec e1/3 |
 | RADIUS Server | 10.40.0.61 | 40 | /24 | 10.40.0.252 | SW-Sec e2/0 |
 
-## IDS VM (Ubuntu Desktop — 3 NICs)
+## IDS VM (Ubuntu Desktop — 2 NICs)
 
 | NIC | IP | VLAN | Purpose | Switch Port |
 |-----|----|------|---------|-------------|
-| ens3 | 10.40.0.10 | 40 | Management + Syslog/NetFlow/SNMP | SW-Sec e0/2 |
+| ens3 | 10.40.0.10 | 40 | Management + Syslog/NetFlow/SNMP + internet via the campus network | SW-Sec e0/2 |
 | ens4 | none | 100 | RSPAN mirror (promiscuous) | SW-Sec e0/3 |
-| ens5 | 192.168.199.10 | cloud | Internet access for packages | cloud NIC |
+
+> **v21+ (2026-06-29):** the direct cloud NIC `ens5` (192.168.199.10) was **removed**. The IDS and the **Kali** attacker host now reach the internet **through the campus network** (default route via the Security SVI gateway 10.40.0.252 → IntFW → PA-VM → dual-ISP edge), so their traffic is ordinary, monitored traffic instead of an out-of-band cloud link.
+
+## Kali Attacker VM (attack generation / detection validation)
+
+| NIC | IP | VLAN | Purpose | Switch Port |
+|-----|----|------|---------|-------------|
+| eth0 | 10.13.1.x (DHCP) | 113 (IT-Admin-B1) | Launches attacks across the campus to validate IDS detection | AccSW2 IT-Admin access port |
+
+> Kali is attached to the **IT-Admin segment** (VLAN 113, `10.13.1.0/24`) so that its
+> attack traffic traverses the campus core and the server-uplink choke point, where
+> RSPAN mirrors it to the IDS. This lets the hierarchical model be exercised end to end
+> on live attack flows (the original purpose of placing Kali on the admin VLAN).
+> Like the IDS, Kali now reaches the internet **through the campus network**, not via a
+> direct cloud NIC — so its tooling/update traffic is also monitored.
 
 ---
 

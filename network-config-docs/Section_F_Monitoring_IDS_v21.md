@@ -969,10 +969,11 @@ show flow interface
 
 # Phase 32 — IDS Setup (Ubuntu Desktop — 10.40.0.10)
 
-> Ubuntu Desktop VM on SW-Security-Mgmt with 3 NICs:
-> - **ens3** (E0/2) → VLAN 40, 10.40.0.10 — management + syslog/NetFlow/SNMP
+> Ubuntu Desktop VM on SW-Security-Mgmt with 2 NICs:
+> - **ens3** (E0/2) → VLAN 40, 10.40.0.10 — management + syslog/NetFlow/SNMP + internet via the campus network
 > - **ens4** (E0/3) → VLAN 100, no IP — RSPAN mirror (promiscuous)
-> - **ens5** (cloud) → 192.168.199.10 — internet access for packages
+>
+> **v21+ UPDATE (2026-06-29):** the direct cloud NIC (`ens5`, 192.168.199.10) was **removed**. The IDS — and the Kali attacker host — now reach the internet **through the campus network** (default route via the Security SVI gateway 10.40.0.252 → IntFW → PA-VM → dual-ISP edge). Their outbound traffic is therefore ordinary, monitored network traffic rather than an out-of-band cloud link, which is also what lets the RSPAN sensor observe Kali's attack traffic end to end.
 
 ---
 
@@ -989,7 +990,7 @@ network:
     ens3:
       addresses: [10.40.0.10/24]
       routes:
-        - to: 10.0.0.0/8
+        - to: default
           via: 10.40.0.252
       nameservers:
         addresses: [10.20.0.20]
@@ -997,20 +998,13 @@ network:
     ens4:
       dhcp4: false
       addresses: []
-    ens5:
-      addresses: [192.168.199.10/24]
-      routes:
-        - to: default
-          via: 192.168.199.128
-      nameservers:
-        addresses: [8.8.8.8]
 ```
 
 ```bash
 sudo netplan apply
 ```
 
-> Default route via ens5 (internet). All 10.0.0.0/8 via ens3 (lab). Gateway is SrvSW1 real IP.
+> Default route now via **ens3 → 10.40.0.252** (Security SVI gateway on SrvSW1). Both campus (10.0.0.0/8) and internet-bound traffic egress through the campus network (→ IntFW → PA-VM → dual-ISP edge), so the IDS host's own traffic is monitored like any other flow. The former `ens5` cloud NIC (192.168.199.10 → 192.168.199.128) has been removed.
 >
 > Historical note: pre-2026-05-04 we also had `1-7.0.0.0/8` static routes here as a workaround when switches used public IPs (1.1.1.1…8.8.8.8) as loopbacks. Loopback migration to `10.255.0.0/24` made those routes obsolete — `10.0.0.0/8` now covers them.
 

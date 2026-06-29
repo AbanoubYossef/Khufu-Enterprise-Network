@@ -6,7 +6,7 @@
 # Section G1 — ISP + Edge Routers + Branch Office
 
 > **Phases 33, 34, 41 — Outside Zone + BGP + Branch VPN**
-> ISP simulation, dual-ISP eBGP/iBGP, route filtering, anti-spoofing, IP SLA failover, branch office WireGuard
+> ISP simulation, dual-ISP eBGP/iBGP, route filtering, anti-spoofing, IP SLA failover, branch office IPsec/IKEv2 site-to-site VPN
 
 ---
 
